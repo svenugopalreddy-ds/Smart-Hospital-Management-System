@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>5f101055f5414e0c9f6a557af0e0f5bd</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_client_5f101055f5414e0c9f6a557af0e0f5bd</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description>Ensures appointment date is not in the past; clears field and shows error if it is</description>
+    <field>appointment_date</field>
+    <global>true</global>
+    <isolate_script>false</isolate_script>
+    <messages/>
+    <name>Validate Appointment Date</name>
+    <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) return;
+
+    if (!newValue) return;
+
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    var appointmentDate = new Date(newValue);
+    appointmentDate.setHours(0, 0, 0, 0);
+
+    if (appointmentDate < today) {
+        g_form.showFieldMsg('appointment_date', 'Appointment date cannot be in the past', 'error');
+        g_form.setValue('appointment_date', '');
+    } else {
+        g_form.hideFieldMsg('appointment_date');
+    }
+}
+]]></script>
+    <table>x_1959082_smart_0_appointment</table>
+    <type>onChange</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>

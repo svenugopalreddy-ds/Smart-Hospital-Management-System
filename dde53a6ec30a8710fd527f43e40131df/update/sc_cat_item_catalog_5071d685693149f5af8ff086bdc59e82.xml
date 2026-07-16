@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+  <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+    <sys_id>5071d685693149f5af8ff086bdc59e82</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sc_cat_item_catalog_5071d685693149f5af8ff086bdc59e82</sys_update_name>
+    <sc_cat_item>ec9a6a3c8dad4f6abbaa1b78f9dd3b45</sc_cat_item>
+    <sc_catalog>e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+  </sc_cat_item_catalog>
+</record_update>

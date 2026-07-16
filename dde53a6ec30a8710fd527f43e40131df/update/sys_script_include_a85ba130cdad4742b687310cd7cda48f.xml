@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+  <sys_script_include action="INSERT_OR_UPDATE">
+    <sys_id>a85ba130cdad4742b687310cd7cda48f</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_include_a85ba130cdad4742b687310cd7cda48f</sys_update_name>
+    <access>package_private</access>
+    <active>true</active>
+    <api_name>x_1959082_smart_0.BillingUtils</api_name>
+    <caller_access/>
+    <client_callable>false</client_callable>
+    <description>Billing utility class with methods for bill calculation, outstanding bill lookup, and receipt number generation.</description>
+    <mobile_callable>false</mobile_callable>
+    <name>BillingUtils</name>
+    <sandbox_callable>false</sandbox_callable>
+    <script><![CDATA[var BillingUtils = Class.create();
+BillingUtils.prototype = {
+    initialize: function() {},
+
+    /**
+     * Calculate net bill amount after discount and tax
+     * @param {number} totalAmount - The base total amount
+     * @param {number} discount - Discount percentage (0-100)
+     * @param {number} taxRate - Tax rate percentage (0-100)
+     * @returns {object} Object with discountAmount, taxAmount, and netAmount
+     */
+    calculateBillTotal: function(totalAmount, discount, taxRate) {
+        var amount = parseFloat(totalAmount) || 0;
+        var discountPct = parseFloat(discount) || 0;
+        var tax = parseFloat(taxRate) || 0;
+
+        var discountAmount = amount * (discountPct / 100);
+        var amountAfterDiscount = amount - discountAmount;
+        var taxAmount = amountAfterDiscount * (tax / 100);
+        var netAmount = amountAfterDiscount + taxAmount;
+
+        return {
+            discountAmount: Math.round(discountAmount * 100) / 100,
+            taxAmount: Math.round(taxAmount * 100) / 100,
+            netAmount: Math.round(netAmount * 100) / 100
+        };
+    },
+
+    /**
+     * Get all unpaid/outstanding bills for a patient
+     * @param {string} patientSysId - The sys_id of the patient
+     * @returns {Array} Array of outstanding bill objects
+     */
+    getOutstandingBills: function(patientSysId) {
+        var bills = [];
+        var gr = new GlideRecord('x_1959082_smart_0_billing');
+        gr.addQuery('patient', patientSysId);
+        gr.addQuery('payment_status', 'unpaid');
+        gr.orderByDesc('sys_created_on');
+        gr.query();
+        while (gr.next()) {
+            bills.push({
+                sys_id: gr.getUniqueValue(),
+                bill_number: gr.getValue('number'),
+                total_amount: gr.getValue('total_amount'),
+                billing_date: gr.getValue('billing_date'),
+                description: gr.getValue('description')
+            });
+        }
+        return bills;
+    },
+
+    /**
+     * Generate a unique receipt number with prefix RCP and timestamp
+     * @returns {string} Unique receipt number (e.g., RCP-20250101-001)
+     */
+    generateReceiptNumber: function() {
+        var now = new GlideDateTime();
+        var datePart = now.getLocalDate().toString().replace(/-/g, '');
+        var random = Math.floor(Math.random() * 900) + 100;
+        return 'RCP-' + datePart + '-' + random;
+    },
+
+    type: 'BillingUtils'
+};
+]]></script>
+  </sys_script_include>
+</record_update>

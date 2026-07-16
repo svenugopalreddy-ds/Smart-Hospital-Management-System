@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>45bb43ae659143a097507acb0325a93e</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_app_module_45bb43ae659143a097507acb0325a93e</sys_update_name>
+    <active>true</active>
+    <application>39f35c4eb3f748069c8cf9be47edb7dc</application>
+    <hint>View Admissions</hint>
+    <link_type>LIST</link_type>
+    <name>x_1959082_smart_0_admission</name>
+    <order>500</order>
+    <title>Admissions</title>
+  </sys_app_module>
+</record_update>

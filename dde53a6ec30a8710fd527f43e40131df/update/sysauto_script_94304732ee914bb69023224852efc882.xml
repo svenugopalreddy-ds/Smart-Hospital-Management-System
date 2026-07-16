@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+  <sysauto_script action="INSERT_OR_UPDATE">
+    <sys_id>94304732ee914bb69023224852efc882</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sysauto_script_94304732ee914bb69023224852efc882</sys_update_name>
+    <active>true</active>
+    <advanced>false</advanced>
+    <business_calendar/>
+    <condition/>
+    <conditional>false</conditional>
+    <entered_run_end/>
+    <entered_run_start/>
+    <entered_time>1970-01-01 08:00:00</entered_time>
+    <max_drift/>
+    <name>SHMS Daily Appointment Reminder</name>
+    <offset/>
+    <offset_type>0</offset_type>
+    <repeat_every/>
+    <run_as/>
+    <run_as_tz/>
+    <run_dayofmonth>1</run_dayofmonth>
+    <run_dayofweek>1</run_dayofweek>
+    <run_daysofweek/>
+    <run_end/>
+    <run_month>1</run_month>
+    <run_period/>
+    <run_start>2026-07-16 07:58:19</run_start>
+    <run_time>1970-01-01 08:00:00</run_time>
+    <run_type>daily</run_type>
+    <run_weekinmonth>1</run_weekinmonth>
+    <script><![CDATA[(function() {
+    /**
+     * SHMS Daily Appointment Reminder
+     * Finds all appointments scheduled for today with status "Confirmed",
+     * logs a summary, and triggers reminder events for each.
+     */
+
+    var today = new GlideDateTime();
+    var todayDate = today.getLocalDate().toString();
+
+    gs.info('SHMS Daily Appointment Reminder: Checking appointments for ' + todayDate);
+
+    var gr = new GlideRecord('x_1959082_smart_0_appointment');
+    gr.addQuery('appointment_date', todayDate);
+    gr.addQuery('status', 'confirmed');
+    gr.query();
+
+    var count = 0;
+    while (gr.next()) {
+        count++;
+
+        // Get patient and doctor display values for logging
+        var patientName = gr.getDisplayValue('patient');
+        var doctorName = gr.getDisplayValue('doctor');
+        var timeSlot = gr.getDisplayValue('time_slot');
+
+        gs.info('SHMS Reminder: Appointment for ' + patientName +
+            ' with Dr. ' + doctorName + ' at ' + timeSlot);
+
+        // Fire event for each appointment to trigger email notifications
+        gs.eventQueue(
+            'x_1959082_smart_0.appointment.reminder',
+            gr,
+            patientName,
+            doctorName
+        );
+    }
+
+    gs.info('SHMS Daily Appointment Reminder: Processed ' + count +
+        ' confirmed appointment(s) for today (' + todayDate + ')');
+})();
+]]></script>
+    <sys_policy/>
+    <time_zone/>
+    <upgrade_safe>false</upgrade_safe>
+  </sysauto_script>
+</record_update>

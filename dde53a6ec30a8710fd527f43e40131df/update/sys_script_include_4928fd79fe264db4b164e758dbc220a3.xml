@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+  <sys_script_include action="INSERT_OR_UPDATE">
+    <sys_id>4928fd79fe264db4b164e758dbc220a3</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_include_4928fd79fe264db4b164e758dbc220a3</sys_update_name>
+    <access>package_private</access>
+    <active>true</active>
+    <api_name>x_1959082_smart_0.HospitalAjax</api_name>
+    <caller_access/>
+    <client_callable>true</client_callable>
+    <description>Client-callable AJAX processor for retrieving available time slots and patient information.</description>
+    <mobile_callable>false</mobile_callable>
+    <name>HospitalAjax</name>
+    <sandbox_callable>false</sandbox_callable>
+    <script><![CDATA[var HospitalAjax = Class.create();
+HospitalAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    /**
+     * Get available time slots for a doctor on a specific date.
+     * Checks existing appointments and returns only unbooked slots.
+     * Client params: sysparm_doctor_sys_id, sysparm_date
+     * @returns {string} JSON array of available time slots
+     */
+    getAvailableSlots: function() {
+        var doctorSysId = this.getParameter('sysparm_doctor_sys_id');
+        var date = this.getParameter('sysparm_date');
+
+        if (!doctorSysId || !date) {
+            return JSON.stringify({ error: 'Missing required parameters' });
+        }
+
+        var allSlots = [
+            '09:00 AM', '10:00 AM', '11:00 AM', '12:00 PM',
+            '02:00 PM', '03:00 PM', '04:00 PM'
+        ];
+
+        // Find booked slots for this doctor on this date
+        var bookedSlots = [];
+        var gr = new GlideRecord('x_1959082_smart_0_appointment');
+        gr.addQuery('doctor', doctorSysId);
+        gr.addQuery('appointment_date', date);
+        gr.addQuery('status', '!=', 'cancelled');
+        gr.query();
+        while (gr.next()) {
+            bookedSlots.push(gr.getValue('time_slot'));
+        }
+
+        // Filter out booked slots
+        var availableSlots = [];
+        for (var i = 0; i < allSlots.length; i++) {
+            if (bookedSlots.indexOf(allSlots[i]) === -1) {
+                availableSlots.push(allSlots[i]);
+            }
+        }
+
+        return JSON.stringify(availableSlots);
+    },
+
+    /**
+     * Get patient summary information by sys_id.
+     * Client param: sysparm_patient_sys_id
+     * @returns {string} JSON object with patient summary
+     */
+    getPatientInfo: function() {
+        var patientSysId = this.getParameter('sysparm_patient_sys_id');
+
+        if (!patientSysId) {
+            return JSON.stringify({ error: 'Missing patient sys_id' });
+        }
+
+        var gr = new GlideRecord('x_1959082_smart_0_patient');
+        if (gr.get(patientSysId)) {
+            return JSON.stringify({
+                sys_id: gr.getUniqueValue(),
+                first_name: gr.getValue('first_name'),
+                last_name: gr.getValue('last_name'),
+                date_of_birth: gr.getValue('date_of_birth'),
+                gender: gr.getDisplayValue('gender'),
+                phone: gr.getValue('phone'),
+                email: gr.getValue('email')
+            });
+        }
+
+        return JSON.stringify({ error: 'Patient not found' });
+    },
+
+    type: 'HospitalAjax'
+});
+]]></script>
+  </sys_script_include>
+</record_update>

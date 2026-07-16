@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>683f0de623174ed38931b853f8a755c9</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_683f0de623174ed38931b853f8a755c9</sys_update_name>
+    <inactive>false</inactive>
+    <order>1</order>
+    <question cat_item="a58b341772c9463fbba9be632de26179" name="emergency_type" variable_set="NULL">227258dfda854cebbc1839afd2e242a1</question>
+    <text>Medical Emergency</text>
+    <value>medical_emergency</value>
+  </question_choice>
+</record_update>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="visit_type" table="x_1959082_smart_0_appointment">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>9ca5ba084dfa4b0182f475b09a42de4d</sys_id>
+      <name>x_1959082_smart_0_appointment</name>
+      <element>visit_type</element>
+      <label>Consultation</label>
+      <value>consultation</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ff1e527d9d8d4c9bb586780b0e35329a</sys_id>
+      <name>x_1959082_smart_0_appointment</name>
+      <element>visit_type</element>
+      <label>Follow-up</label>
+      <value>follow_up</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>8a5911e55245496fac044e8725a9303c</sys_id>
+      <name>x_1959082_smart_0_appointment</name>
+      <element>visit_type</element>
+      <label>Surgery</label>
+      <value>surgery</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>cedf8112cbdb43d8affdf183c6fddc0d</sys_id>
+      <name>x_1959082_smart_0_appointment</name>
+      <element>visit_type</element>
+      <label>Emergency</label>
+      <value>emergency</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>dcc5822efd584fb9b4dae9660cf40ebb</sys_id>
+      <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+      <name>x_1959082_smart_0_appointment</name>
+      <element>visit_type</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

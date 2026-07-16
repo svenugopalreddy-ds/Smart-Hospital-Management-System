@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="condition_at_discharge" table="x_1959082_smart_0_discharge">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c001352415a445eaa21c44e4c32e216b</sys_id>
+      <name>x_1959082_smart_0_discharge</name>
+      <element>condition_at_discharge</element>
+      <label>Stable</label>
+      <value>stable</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>b30d49f684b84adaa51c6b92410dfd60</sys_id>
+      <name>x_1959082_smart_0_discharge</name>
+      <element>condition_at_discharge</element>
+      <label>Improved</label>
+      <value>improved</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>528664d8910846f7a2687734f9685821</sys_id>
+      <name>x_1959082_smart_0_discharge</name>
+      <element>condition_at_discharge</element>
+      <label>Critical</label>
+      <value>critical</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6b82cfb7c5334e9398d2073cace25194</sys_id>
+      <name>x_1959082_smart_0_discharge</name>
+      <element>condition_at_discharge</element>
+      <label>Deceased</label>
+      <value>deceased</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>2fd54213d70b48f3af602d824a956b88</sys_id>
+      <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+      <name>x_1959082_smart_0_discharge</name>
+      <element>condition_at_discharge</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

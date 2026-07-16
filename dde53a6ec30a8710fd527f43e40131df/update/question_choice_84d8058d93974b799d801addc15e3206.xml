@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>84d8058d93974b799d801addc15e3206</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_84d8058d93974b799d801addc15e3206</sys_update_name>
+    <inactive>false</inactive>
+    <order>5</order>
+    <question cat_item="441cb90b37c94b58a306231fca49a0c5" name="preferred_bed_type" variable_set="NULL">36c57289551f472ea08a7c8605511840</question>
+    <text>Emergency</text>
+    <value>emergency</value>
+  </question_choice>
+</record_update>

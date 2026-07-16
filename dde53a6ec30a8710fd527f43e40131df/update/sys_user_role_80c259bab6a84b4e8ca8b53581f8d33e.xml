@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>80c259bab6a84b4e8ca8b53581f8d33e</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_user_role_80c259bab6a84b4e8ca8b53581f8d33e</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Nurse - Access to patient records, admissions, and bed management</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_1959082_smart_0.nurse</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>nurse</suffix>
+  </sys_user_role>
+</record_update>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>ae425496c7d14e8db7cb9feacedae7ce</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_security_acl_role_ae425496c7d14e8db7cb9feacedae7ce</sys_update_name>
+    <sys_security_acl>d5f86725103d4810b288ea9fd3971f7d</sys_security_acl>
+    <sys_user_role name="x_1959082_smart_0.pharmacist">700bdf6078c3444b8788e73dcdfa8a3a</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

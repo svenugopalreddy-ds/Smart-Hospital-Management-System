@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>4cbee801a57e4c798e7a244511801082</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_client_4cbee801a57e4c798e7a244511801082</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description>Validates that age calculated from date of birth is between 0 and 150</description>
+    <field>date_of_birth</field>
+    <global>true</global>
+    <isolate_script>false</isolate_script>
+    <messages/>
+    <name>Age Validation</name>
+    <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) return;
+
+    if (!newValue) return;
+
+    var today = new Date();
+    var dob = new Date(newValue);
+    var age = today.getFullYear() - dob.getFullYear();
+    var monthDiff = today.getMonth() - dob.getMonth();
+    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dob.getDate())) {
+        age--;
+    }
+
+    if (age < 0 || age > 150) {
+        g_form.showFieldMsg('date_of_birth', 'Invalid date of birth', 'error');
+    } else {
+        g_form.hideFieldMsg('date_of_birth');
+    }
+}
+]]></script>
+    <table>x_1959082_smart_0_patient</table>
+    <type>onChange</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>

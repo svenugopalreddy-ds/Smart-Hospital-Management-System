@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>2e0cc53da6ca49269c479570c5cee2c8</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_client_2e0cc53da6ca49269c479570c5cee2c8</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description>Shows and makes insurance_policy_number mandatory when insurance_provider has a value</description>
+    <field>insurance_provider</field>
+    <global>true</global>
+    <isolate_script>false</isolate_script>
+    <messages/>
+    <name>Show Insurance Fields Conditionally</name>
+    <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) return;
+
+    if (newValue) {
+        g_form.setDisplay('insurance_policy_number', true);
+        g_form.setMandatory('insurance_policy_number', true);
+    } else {
+        g_form.setDisplay('insurance_policy_number', false);
+        g_form.setMandatory('insurance_policy_number', false);
+        g_form.setValue('insurance_policy_number', '');
+    }
+}
+]]></script>
+    <table>x_1959082_smart_0_patient</table>
+    <type>onChange</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>

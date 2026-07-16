@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>79b6eb125b914d42bce1a8aab9109607</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_user_role_79b6eb125b914d42bce1a8aab9109607</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Lab Technician - Manages laboratory tests and processes lab requests</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_1959082_smart_0.lab_technician</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>lab_technician</suffix>
+  </sys_user_role>
+</record_update>

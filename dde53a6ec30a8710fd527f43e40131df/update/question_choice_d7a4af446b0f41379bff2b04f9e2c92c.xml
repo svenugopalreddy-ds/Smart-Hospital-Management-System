@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>d7a4af446b0f41379bff2b04f9e2c92c</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_d7a4af446b0f41379bff2b04f9e2c92c</sys_update_name>
+    <inactive>false</inactive>
+    <order>1</order>
+    <question cat_item="4d9f681e09764149b3c235a5bbcdd26d" name="certificate_type" variable_set="NULL">2621004607a3432fa49beeec93c0434d</question>
+    <text>Fitness</text>
+    <value>fitness</value>
+  </question_choice>
+</record_update>

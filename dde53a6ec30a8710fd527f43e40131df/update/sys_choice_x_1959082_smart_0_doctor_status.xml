@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1959082_smart_0_doctor">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>274f4995dfe444209d3c3cdb1ff9d3c9</sys_id>
+      <name>x_1959082_smart_0_doctor</name>
+      <element>status</element>
+      <label>Active</label>
+      <value>active</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ba936583629e40908a103de39c039379</sys_id>
+      <name>x_1959082_smart_0_doctor</name>
+      <element>status</element>
+      <label>On Leave</label>
+      <value>on_leave</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>e4e0079f10ef4db5b9946e469712996c</sys_id>
+      <name>x_1959082_smart_0_doctor</name>
+      <element>status</element>
+      <label>Inactive</label>
+      <value>inactive</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>bb57e91cef084745bb0290be749c70a6</sys_id>
+      <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+      <name>x_1959082_smart_0_doctor</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

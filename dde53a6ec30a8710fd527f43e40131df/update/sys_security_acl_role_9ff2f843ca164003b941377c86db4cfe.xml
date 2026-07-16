@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>9ff2f843ca164003b941377c86db4cfe</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_security_acl_role_9ff2f843ca164003b941377c86db4cfe</sys_update_name>
+    <sys_security_acl>da19f5a9f8464adab5c3ea99b3cf4dbb</sys_security_acl>
+    <sys_user_role name="x_1959082_smart_0.receptionist">6d97c625929d45e2af5f0d1775834609</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

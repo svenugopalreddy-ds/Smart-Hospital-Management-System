@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>15e9db4ea19d4320ab8f7ef16bd2e6e7</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_security_acl_role_15e9db4ea19d4320ab8f7ef16bd2e6e7</sys_update_name>
+    <sys_security_acl>539f17ad338b471bb0afad9983f14b8d</sys_security_acl>
+    <sys_user_role name="x_1959082_smart_0.hospital_admin">5b4ddb31f21040489a79d44db9116b1a</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

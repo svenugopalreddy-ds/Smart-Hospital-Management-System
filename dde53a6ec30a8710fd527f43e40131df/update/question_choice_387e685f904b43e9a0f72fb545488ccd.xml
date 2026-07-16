@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>387e685f904b43e9a0f72fb545488ccd</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_387e685f904b43e9a0f72fb545488ccd</sys_update_name>
+    <inactive>false</inactive>
+    <order>2</order>
+    <question cat_item="3c2ad031dbd243a8b30459e6f1e6f30a" name="visit_type" variable_set="NULL">f96ca364e73745b9b695898dc44b2534</question>
+    <text>Follow-up</text>
+    <value>follow_up</value>
+  </question_choice>
+</record_update>

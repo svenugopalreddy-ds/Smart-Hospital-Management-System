@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="blood_group" table="x_1959082_smart_0_patient">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a1b555eca38b499599d2b7a4edd80345</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>A+</label>
+      <value>a_positive</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a3953f964f5c4c2da34203537bf95a5f</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>A-</label>
+      <value>a_negative</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>d33786df77204afd9fafbea075f763a6</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>B+</label>
+      <value>b_positive</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>e6f98f0ccbbf4078bdf134812d9d42ac</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>B-</label>
+      <value>b_negative</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>e4738bba14834a3b8782863f63e3fd4a</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>AB+</label>
+      <value>ab_positive</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>995ca01ca57748e3921f32c7ebfeb884</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>AB-</label>
+      <value>ab_negative</value>
+      <sequence>5</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>10932e60cbb84aa89ef2a915ce1fa579</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>O+</label>
+      <value>o_positive</value>
+      <sequence>6</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6686a007440f47db8bd4dd1342c343e1</sys_id>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+      <label>O-</label>
+      <value>o_negative</value>
+      <sequence>7</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>d36cf46821054e4aab9c25005190c2d5</sys_id>
+      <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+      <name>x_1959082_smart_0_patient</name>
+      <element>blood_group</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

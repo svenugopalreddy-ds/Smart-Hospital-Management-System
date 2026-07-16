@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+  <sys_number action="INSERT_OR_UPDATE">
+    <sys_id>0fd8b652c6d944d8ab5a3ce6fadc2e7f</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_number_0fd8b652c6d944d8ab5a3ce6fadc2e7f</sys_update_name>
+    <category>x_1959082_smart_0_patient</category>
+    <maximum_digits>7</maximum_digits>
+    <number>1000</number>
+    <prefix>PAT</prefix>
+  </sys_number>
+</record_update>

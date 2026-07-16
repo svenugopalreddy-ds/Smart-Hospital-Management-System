@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>887f21f868194dd9b13f4012c08fb59c</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_client_887f21f868194dd9b13f4012c08fb59c</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description>Displays info messages about updating emergency contact information on admission form load</description>
+    <field/>
+    <global>true</global>
+    <isolate_script>false</isolate_script>
+    <messages/>
+    <name>Emergency Contact Info for Admissions</name>
+    <script><![CDATA[function onLoad() {
+    g_form.showFieldMsg('emergency_contact_name', 'Please ensure emergency contact information is up to date for this admission', 'info');
+    g_form.showFieldMsg('emergency_contact_phone', 'Emergency contact phone should be verified before admission', 'info');
+}
+]]></script>
+    <table>x_1959082_smart_0_admission</table>
+    <type>onLoad</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>

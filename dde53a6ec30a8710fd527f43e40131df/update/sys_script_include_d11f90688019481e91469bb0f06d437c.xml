@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+  <sys_script_include action="INSERT_OR_UPDATE">
+    <sys_id>d11f90688019481e91469bb0f06d437c</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_script_include_d11f90688019481e91469bb0f06d437c</sys_update_name>
+    <access>package_private</access>
+    <active>true</active>
+    <api_name>x_1959082_smart_0.HospitalUtils</api_name>
+    <caller_access/>
+    <client_callable>false</client_callable>
+    <description>General hospital utility class with methods for patient lookup, doctor queries, bed availability, and age calculation.</description>
+    <mobile_callable>false</mobile_callable>
+    <name>HospitalUtils</name>
+    <sandbox_callable>false</sandbox_callable>
+    <script><![CDATA[var HospitalUtils = Class.create();
+HospitalUtils.prototype = {
+    initialize: function() {},
+
+    /**
+     * Look up a patient by their patient_id field
+     * @param {string} patientId - The patient ID value
+     * @returns {GlideRecord|null} The patient record or null if not found
+     */
+    getPatientById: function(patientId) {
+        var gr = new GlideRecord('x_1959082_smart_0_patient');
+        gr.addQuery('patient_id', patientId);
+        gr.query();
+        if (gr.next()) {
+            return gr;
+        }
+        return null;
+    },
+
+    /**
+     * Get all active doctors in a specific department
+     * @param {string} departmentSysId - The sys_id of the department
+     * @returns {Array} Array of doctor objects with sys_id, name, and specialization
+     */
+    getDoctorsByDepartment: function(departmentSysId) {
+        var doctors = [];
+        var gr = new GlideRecord('x_1959082_smart_0_doctor');
+        gr.addQuery('department', departmentSysId);
+        gr.addQuery('active', true);
+        gr.query();
+        while (gr.next()) {
+            doctors.push({
+                sys_id: gr.getUniqueValue(),
+                name: gr.getDisplayValue('first_name') + ' ' + gr.getDisplayValue('last_name'),
+                specialization: gr.getDisplayValue('specialization')
+            });
+        }
+        return doctors;
+    },
+
+    /**
+     * Get available beds filtered by type
+     * @param {string} bedType - The bed type to filter (e.g., General, Private, ICU)
+     * @returns {Array} Array of available bed objects
+     */
+    getAvailableBeds: function(bedType) {
+        var beds = [];
+        var gr = new GlideRecord('x_1959082_smart_0_bed');
+        gr.addQuery('status', 'available');
+        if (bedType) {
+            gr.addQuery('bed_type', bedType);
+        }
+        gr.query();
+        while (gr.next()) {
+            beds.push({
+                sys_id: gr.getUniqueValue(),
+                bed_number: gr.getValue('bed_number'),
+                bed_type: gr.getDisplayValue('bed_type'),
+                ward: gr.getDisplayValue('ward')
+            });
+        }
+        return beds;
+    },
+
+    /**
+     * Calculate age from date of birth
+     * @param {string} dateOfBirth - Date of birth in ServiceNow date format
+     * @returns {number} Age in years
+     */
+    calculateAge: function(dateOfBirth) {
+        if (!dateOfBirth) {
+            return 0;
+        }
+        var dob = new GlideDateTime(dateOfBirth);
+        var now = new GlideDateTime();
+        var duration = GlideDateTime.subtract(dob, now);
+        var years = Math.floor(parseInt(duration.getNumericValue()) / (365.25 * 24 * 60 * 60 * 1000));
+        return years;
+    },
+
+    type: 'HospitalUtils'
+};
+]]></script>
+  </sys_script_include>
+</record_update>

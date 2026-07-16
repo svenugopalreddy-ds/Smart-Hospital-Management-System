@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>a936b4e490c44cde83290ec2fe1ffbcd</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>sys_security_acl_role_a936b4e490c44cde83290ec2fe1ffbcd</sys_update_name>
+    <sys_security_acl>4094a96ccadf4b7ca596ea9bc0fac0b6</sys_security_acl>
+    <sys_user_role name="x_1959082_smart_0.insurance_officer">06d0dd4a18d04bfa8a2af38ed072c947</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

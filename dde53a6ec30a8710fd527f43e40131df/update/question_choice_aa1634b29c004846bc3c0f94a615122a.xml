@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>aa1634b29c004846bc3c0f94a615122a</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_aa1634b29c004846bc3c0f94a615122a</sys_update_name>
+    <inactive>false</inactive>
+    <order>1</order>
+    <question cat_item="ec9a6a3c8dad4f6abbaa1b78f9dd3b45" name="priority" variable_set="NULL">58e10a5a0cfc42edbd1847c1fc57f175</question>
+    <text>Routine</text>
+    <value>routine</value>
+  </question_choice>
+</record_update>

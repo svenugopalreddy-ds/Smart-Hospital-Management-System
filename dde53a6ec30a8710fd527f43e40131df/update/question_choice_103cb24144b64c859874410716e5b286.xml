@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>103cb24144b64c859874410716e5b286</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_103cb24144b64c859874410716e5b286</sys_update_name>
+    <inactive>false</inactive>
+    <order>4</order>
+    <question cat_item="4d9f681e09764149b3c235a5bbcdd26d" name="certificate_type" variable_set="NULL">2621004607a3432fa49beeec93c0434d</question>
+    <text>Other</text>
+    <value>other</value>
+  </question_choice>
+</record_update>

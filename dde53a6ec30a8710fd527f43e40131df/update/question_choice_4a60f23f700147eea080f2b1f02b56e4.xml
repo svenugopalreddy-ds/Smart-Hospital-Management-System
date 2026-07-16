@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>4a60f23f700147eea080f2b1f02b56e4</sys_id>
+    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+    <sys_update_name>question_choice_4a60f23f700147eea080f2b1f02b56e4</sys_update_name>
+    <inactive>false</inactive>
+    <order>5</order>
+    <question cat_item="3c2ad031dbd243a8b30459e6f1e6f30a" name="time_slot" variable_set="NULL">e353d6e1166244b8b83829f4440da42e</question>
+    <text>02:00 PM</text>
+    <value>02_00_pm</value>
+  </question_choice>
+</record_update>

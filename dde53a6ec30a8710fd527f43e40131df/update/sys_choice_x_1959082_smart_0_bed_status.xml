@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1959082_smart_0_bed">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c5c000fe61b948efb3e12b80695117be</sys_id>
+      <name>x_1959082_smart_0_bed</name>
+      <element>status</element>
+      <label>Available</label>
+      <value>available</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>8a1b9a67aa91481280c873df116fb633</sys_id>
+      <name>x_1959082_smart_0_bed</name>
+      <element>status</element>
+      <label>Occupied</label>
+      <value>occupied</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ab159bf1fd45453cabbdeb06659d7b90</sys_id>
+      <name>x_1959082_smart_0_bed</name>
+      <element>status</element>
+      <label>Maintenance</label>
+      <value>maintenance</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>4145442229824b71a09f91dff1abec39</sys_id>
+      <name>x_1959082_smart_0_bed</name>
+      <element>status</element>
+      <label>Reserved</label>
+      <value>reserved</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>e3bf5a9a10034f04b2b7f8735592fe40</sys_id>
+      <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+      <name>x_1959082_smart_0_bed</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>
