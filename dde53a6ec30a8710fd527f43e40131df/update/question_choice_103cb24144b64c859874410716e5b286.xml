@@ -1,12 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
-  <question_choice action="INSERT_OR_UPDATE">
-    <sys_id>103cb24144b64c859874410716e5b286</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>question_choice_103cb24144b64c859874410716e5b286</sys_update_name>
-    <inactive>false</inactive>
-    <order>4</order>
-    <question cat_item="4d9f681e09764149b3c235a5bbcdd26d" name="certificate_type" variable_set="NULL">2621004607a3432fa49beeec93c0434d</question>
-    <text>Other</text>
-    <value>other</value>
-  </question_choice>
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>4</order>
+        <published_ref/>
+        <question display_value="Certificate Type">2621004607a3432fa49beeec93c0434d</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:58:32</sys_created_on>
+        <sys_id>103cb24144b64c859874410716e5b286</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Other</sys_name>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>question_choice_103cb24144b64c859874410716e5b286</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:58:32</sys_updated_on>
+        <text>Other</text>
+        <value>other</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=103cb24144b64c859874410716e5b286"/>
 </record_update>

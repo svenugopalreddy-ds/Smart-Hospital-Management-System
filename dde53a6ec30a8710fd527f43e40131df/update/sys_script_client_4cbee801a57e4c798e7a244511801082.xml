@@ -1,17 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
-  <sys_script_client action="INSERT_OR_UPDATE">
-    <sys_id>4cbee801a57e4c798e7a244511801082</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_script_client_4cbee801a57e4c798e7a244511801082</sys_update_name>
-    <active>true</active>
-    <applies_extended>false</applies_extended>
-    <description>Validates that age calculated from date of birth is between 0 and 150</description>
-    <field>date_of_birth</field>
-    <global>true</global>
-    <isolate_script>false</isolate_script>
-    <messages/>
-    <name>Age Validation</name>
-    <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Validates that age calculated from date of birth is between 0 and 150</description>
+        <field>date_of_birth</field>
+        <global>true</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>Age Validation</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
     if (isLoading) return;
 
     if (!newValue) return;
@@ -31,9 +30,24 @@
     }
 }
 ]]></script>
-    <table>x_1959082_smart_0_patient</table>
-    <type>onChange</type>
-    <ui_type>10</ui_type>
-    <view/>
-  </sys_script_client>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4cbee801a57e4c798e7a244511801082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Age Validation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>sys_script_client_4cbee801a57e4c798e7a244511801082</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:16</sys_updated_on>
+        <table>x_1959082_smart_0_patient</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
 </record_update>

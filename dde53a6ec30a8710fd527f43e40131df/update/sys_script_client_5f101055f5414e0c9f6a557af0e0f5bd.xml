@@ -1,17 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
-  <sys_script_client action="INSERT_OR_UPDATE">
-    <sys_id>5f101055f5414e0c9f6a557af0e0f5bd</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_script_client_5f101055f5414e0c9f6a557af0e0f5bd</sys_update_name>
-    <active>true</active>
-    <applies_extended>false</applies_extended>
-    <description>Ensures appointment date is not in the past; clears field and shows error if it is</description>
-    <field>appointment_date</field>
-    <global>true</global>
-    <isolate_script>false</isolate_script>
-    <messages/>
-    <name>Validate Appointment Date</name>
-    <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Ensures appointment date is not in the past; clears field and shows error if it is</description>
+        <field>appointment_date</field>
+        <global>true</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>Validate Appointment Date</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
     if (isLoading) return;
 
     if (!newValue) return;
@@ -30,9 +29,24 @@
     }
 }
 ]]></script>
-    <table>x_1959082_smart_0_appointment</table>
-    <type>onChange</type>
-    <ui_type>10</ui_type>
-    <view/>
-  </sys_script_client>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5f101055f5414e0c9f6a557af0e0f5bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Validate Appointment Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>sys_script_client_5f101055f5414e0c9f6a557af0e0f5bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:16</sys_updated_on>
+        <table>x_1959082_smart_0_appointment</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
 </record_update>

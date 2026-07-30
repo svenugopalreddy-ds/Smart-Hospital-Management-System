@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6a51071fa61349b6b53557bcb9286151" label="Doctor" name="x_1959082_smart_0_doctor" type="collection">
+        <element label="Department" max_length="32" name="department" reference="x_1959082_smart_0_hospital_department" type="reference"/>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="Consultation Fee" max_length="20" name="consultation_fee" type="decimal"/>
+        <element label="Qualification" max_length="200" name="qualification" type="string"/>
+        <element label="Phone" mandatory="true" max_length="20" name="phone" type="string"/>
+        <element label="Specialization" max_length="100" name="specialization" type="string"/>
+        <element label="Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element label="Employee ID" mandatory="true" max_length="40" name="employee_id" type="string"/>
+        <element label="Email" max_length="100" name="email" type="email"/>
+        <element choice="3" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="On Leave" sequence="1" value="on_leave"/>
+                <element inactive_on_update="false" label="Inactive" sequence="2" value="inactive"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

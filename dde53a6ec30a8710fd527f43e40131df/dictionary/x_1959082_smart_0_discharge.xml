@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="34f4c4a345394ef782179c3578236dc6" label="Discharge" name="x_1959082_smart_0_discharge" type="collection">
+        <element label="Discharge Date" mandatory="true" max_length="40" name="discharge_date" type="glide_date_time"/>
+        <element label="Discharge Summary" mandatory="true" max_length="2000" name="discharge_summary" type="string"/>
+        <element choice="3" default="stable" label="Condition at Discharge" max_length="40" name="condition_at_discharge" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Critical" sequence="2" value="critical"/>
+                <element inactive_on_update="false" label="Deceased" sequence="3" value="deceased"/>
+                <element inactive_on_update="false" label="Improved" sequence="1" value="improved"/>
+                <element inactive_on_update="false" label="Stable" sequence="0" value="stable"/>
+            </choice>
+        </element>
+        <element label="Doctor" mandatory="true" max_length="32" name="doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element choice="3" default="pending" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+            </choice>
+        </element>
+        <element label="Admission" mandatory="true" max_length="32" name="admission" reference="x_1959082_smart_0_admission" type="reference"/>
+        <element label="Follow-up Date" max_length="40" name="follow_up_date" type="glide_date"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element label="Follow-up Instructions" max_length="1000" name="follow_up_instructions" type="string"/>
+        <index name="index">
+            <element name="admission"/>
+        </index>
+        <index name="index2">
+            <element name="doctor"/>
+        </index>
+        <index name="index3">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

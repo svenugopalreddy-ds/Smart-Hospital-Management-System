@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4c1fde44888e4a91a7f205e27d128f4b" label="Appointment" name="x_1959082_smart_0_appointment" type="collection">
+        <element label="Doctor" mandatory="true" max_length="32" name="doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element label="Appointment Date" mandatory="true" max_length="40" name="appointment_date" type="glide_date"/>
+        <element label="Reason" max_length="500" name="reason" type="string"/>
+        <element label="Time Slot" mandatory="true" max_length="20" name="time_slot" type="string"/>
+        <element choice="3" default="scheduled" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="confirmed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="No Show" sequence="5" value="no_show"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="0" value="scheduled"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="1000" name="notes" type="string"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element choice="3" default="consultation" label="Visit Type" max_length="40" name="visit_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Surgery" sequence="2" value="surgery"/>
+                <element inactive_on_update="false" label="Consultation" sequence="0" value="consultation"/>
+                <element inactive_on_update="false" label="Emergency" sequence="3" value="emergency"/>
+                <element inactive_on_update="false" label="Follow-up" sequence="1" value="follow_up"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="doctor"/>
+        </index>
+        <index name="index2">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

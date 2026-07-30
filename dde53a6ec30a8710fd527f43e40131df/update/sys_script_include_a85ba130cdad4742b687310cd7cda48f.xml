@@ -1,18 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
-  <sys_script_include action="INSERT_OR_UPDATE">
-    <sys_id>a85ba130cdad4742b687310cd7cda48f</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_script_include_a85ba130cdad4742b687310cd7cda48f</sys_update_name>
-    <access>package_private</access>
-    <active>true</active>
-    <api_name>x_1959082_smart_0.BillingUtils</api_name>
-    <caller_access/>
-    <client_callable>false</client_callable>
-    <description>Billing utility class with methods for bill calculation, outstanding bill lookup, and receipt number generation.</description>
-    <mobile_callable>false</mobile_callable>
-    <name>BillingUtils</name>
-    <sandbox_callable>false</sandbox_callable>
-    <script><![CDATA[var BillingUtils = Class.create();
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1959082_smart_0.BillingUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Billing utility class with methods for bill calculation, outstanding bill lookup, and receipt number generation.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>BillingUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var BillingUtils = Class.create();
 BillingUtils.prototype = {
     initialize: function() {},
 
@@ -78,5 +75,17 @@ BillingUtils.prototype = {
     type: 'BillingUtils'
 };
 ]]></script>
-  </sys_script_include>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:16</sys_created_on>
+        <sys_id>a85ba130cdad4742b687310cd7cda48f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BillingUtils</sys_name>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>sys_script_include_a85ba130cdad4742b687310cd7cda48f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:16</sys_updated_on>
+    </sys_script_include>
 </record_update>

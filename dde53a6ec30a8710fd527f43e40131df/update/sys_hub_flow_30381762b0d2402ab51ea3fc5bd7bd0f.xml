@@ -49,7 +49,7 @@
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record/>
+        <version_record>1f96fff7c34a0310fd527f43e401317f</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=30381762b0d2402ab51ea3fc5bd7bd0f"/>
     <sys_variable_value action="delete_multiple" query="document_key=30381762b0d2402ab51ea3fc5bd7bd0f"/>

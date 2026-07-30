@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6074ed5874174cea9d0ca8e4e567c100" label="Payment" name="x_1959082_smart_0_payment" type="collection">
+        <element label="Amount" mandatory="true" max_length="20" name="amount" type="decimal"/>
+        <element choice="3" default="cash" label="Payment Method" max_length="40" name="payment_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cash" sequence="0" value="cash"/>
+                <element inactive_on_update="false" label="Bank Transfer" sequence="5" value="bank_transfer"/>
+                <element inactive_on_update="false" label="Insurance" sequence="3" value="insurance"/>
+                <element inactive_on_update="false" label="Debit Card" sequence="2" value="debit_card"/>
+                <element inactive_on_update="false" label="Credit Card" sequence="1" value="credit_card"/>
+                <element inactive_on_update="false" label="Online" sequence="4" value="online"/>
+            </choice>
+        </element>
+        <element choice="3" default="completed" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Failed" sequence="1" value="failed"/>
+                <element inactive_on_update="false" label="Completed" sequence="0" value="completed"/>
+                <element inactive_on_update="false" label="Refunded" sequence="2" value="refunded"/>
+            </choice>
+        </element>
+        <element label="Transaction Reference" max_length="100" name="transaction_reference" type="string"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element label="Receipt Number" max_length="40" name="receipt_number" type="string"/>
+        <element label="Payment Date" mandatory="true" max_length="40" name="payment_date" type="glide_date_time"/>
+        <element label="Billing" mandatory="true" max_length="32" name="billing" reference="x_1959082_smart_0_billing" type="reference"/>
+        <index name="index">
+            <element name="billing"/>
+        </index>
+        <index name="index2">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

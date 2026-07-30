@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7c15862240b74dad82f25c88beb8275c" label="Hospital Department" name="x_1959082_smart_0_hospital_department" type="collection">
+        <element label="Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element label="Phone" max_length="20" name="phone" type="string"/>
+        <element label="Description" max_length="500" name="description" type="string"/>
+        <element label="Location" max_length="200" name="location" type="string"/>
+        <element label="Head Doctor" max_length="32" name="head_doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <index name="index">
+            <element name="head_doctor"/>
+        </index>
+    </element>
+</database>

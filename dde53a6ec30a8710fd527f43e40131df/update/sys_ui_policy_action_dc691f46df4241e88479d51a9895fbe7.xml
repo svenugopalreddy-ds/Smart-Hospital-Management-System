@@ -1,18 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
-  <sys_ui_policy_action action="INSERT_OR_UPDATE">
-    <sys_id>dc691f46df4241e88479d51a9895fbe7</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_ui_policy_action_dc691f46df4241e88479d51a9895fbe7</sys_update_name>
-    <cleared>false</cleared>
-    <disabled>ignore</disabled>
-    <field>discharge_summary</field>
-    <field_message/>
-    <field_message_type>none</field_message_type>
-    <mandatory>true</mandatory>
-    <table>x_1959082_smart_0_discharge</table>
-    <ui_policy short_description="Discharge Summary Mandatory when Completed" table="x_1959082_smart_0_discharge">de6d4b3fe3b64b9a90a451ffd0908db3</ui_policy>
-    <value/>
-    <value_action>ignore</value_action>
-    <visible>ignore</visible>
-  </sys_ui_policy_action>
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>discharge_summary</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:26</sys_created_on>
+        <sys_id>dc691f46df4241e88479d51a9895fbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>sys_ui_policy_action_dc691f46df4241e88479d51a9895fbe7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:26</sys_updated_on>
+        <table>x_1959082_smart_0_discharge</table>
+        <ui_policy display_value="Discharge Summary Mandatory when Completed">de6d4b3fe3b64b9a90a451ffd0908db3</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=dc691f46df4241e88479d51a9895fbe7"/>
 </record_update>

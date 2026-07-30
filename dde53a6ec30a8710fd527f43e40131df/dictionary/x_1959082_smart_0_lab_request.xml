@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6113b06faf544bf7821d4aefa41ecfdd" label="Lab Request" name="x_1959082_smart_0_lab_request" type="collection">
+        <element label="Result Date" max_length="40" name="result_date" type="glide_date_time"/>
+        <element label="Result" max_length="2000" name="result" type="string"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element choice="3" default="requested" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+                <element inactive_on_update="false" label="Sample Collected" sequence="1" value="sample_collected"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+            </choice>
+        </element>
+        <element label="Request Date" mandatory="true" max_length="40" name="request_date" type="glide_date_time"/>
+        <element label="Notes" max_length="500" name="notes" type="string"/>
+        <element label="Doctor" mandatory="true" max_length="32" name="doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element choice="3" default="routine" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Routine" sequence="0" value="routine"/>
+                <element inactive_on_update="false" label="Urgent" sequence="1" value="urgent"/>
+                <element inactive_on_update="false" label="Emergency" sequence="2" value="emergency"/>
+            </choice>
+        </element>
+        <element label="Test" mandatory="true" max_length="32" name="test" reference="x_1959082_smart_0_laboratory_test" type="reference"/>
+        <index name="index">
+            <element name="doctor"/>
+        </index>
+        <index name="index2">
+            <element name="patient"/>
+        </index>
+        <index name="index3">
+            <element name="test"/>
+        </index>
+    </element>
+</database>

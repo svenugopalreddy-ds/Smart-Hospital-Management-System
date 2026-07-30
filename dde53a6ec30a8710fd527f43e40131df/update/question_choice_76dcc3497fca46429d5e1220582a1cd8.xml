@@ -1,12 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
-  <question_choice action="INSERT_OR_UPDATE">
-    <sys_id>76dcc3497fca46429d5e1220582a1cd8</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>question_choice_76dcc3497fca46429d5e1220582a1cd8</sys_update_name>
-    <inactive>false</inactive>
-    <order>3</order>
-    <question cat_item="3c2ad031dbd243a8b30459e6f1e6f30a" name="time_slot" variable_set="NULL">e353d6e1166244b8b83829f4440da42e</question>
-    <text>11:00 AM</text>
-    <value>11_00_am</value>
-  </question_choice>
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>3</order>
+        <published_ref/>
+        <question display_value="Time Slot">e353d6e1166244b8b83829f4440da42e</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:58:33</sys_created_on>
+        <sys_id>76dcc3497fca46429d5e1220582a1cd8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>11:00 AM</sys_name>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>question_choice_76dcc3497fca46429d5e1220582a1cd8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:58:33</sys_updated_on>
+        <text>11:00 AM</text>
+        <value>11_00_am</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=76dcc3497fca46429d5e1220582a1cd8"/>
 </record_update>

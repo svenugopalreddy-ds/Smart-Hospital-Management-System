@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="51f6022e03724e6f89370a82b3036711" label="Bed" name="x_1959082_smart_0_bed" type="collection">
+        <element label="Bed Number" mandatory="true" max_length="20" name="bed_number" type="string"/>
+        <element label="Daily Rate" max_length="20" name="daily_rate" type="decimal"/>
+        <element choice="3" default="general" label="Bed Type" max_length="40" name="bed_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ICU" sequence="3" value="icu"/>
+                <element inactive_on_update="false" label="Private" sequence="2" value="private_room"/>
+                <element inactive_on_update="false" label="Emergency" sequence="4" value="emergency"/>
+                <element inactive_on_update="false" label="Semi-Private" sequence="1" value="semi_private"/>
+                <element inactive_on_update="false" label="General" sequence="0" value="general"/>
+            </choice>
+        </element>
+        <element choice="3" default="available" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Reserved" sequence="3" value="reserved"/>
+                <element inactive_on_update="false" label="Occupied" sequence="1" value="occupied"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="2" value="maintenance"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+            </choice>
+        </element>
+        <element label="Floor" max_length="40" name="floor" type="integer"/>
+        <element label="Ward" mandatory="true" max_length="80" name="ward" type="string"/>
+    </element>
+</database>

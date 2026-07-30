@@ -1,18 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
-  <sys_ui_policy_action action="INSERT_OR_UPDATE">
-    <sys_id>a33d13d0d3ed424ea4090220b54c3215</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_ui_policy_action_a33d13d0d3ed424ea4090220b54c3215</sys_update_name>
-    <cleared>false</cleared>
-    <disabled>ignore</disabled>
-    <field>notes</field>
-    <field_message/>
-    <field_message_type>none</field_message_type>
-    <mandatory>true</mandatory>
-    <table>x_1959082_smart_0_appointment</table>
-    <ui_policy short_description="Notes Mandatory for Surgery Appointments" table="x_1959082_smart_0_appointment">1662cd977de045609801dd4f3000906d</ui_policy>
-    <value/>
-    <value_action>ignore</value_action>
-    <visible>ignore</visible>
-  </sys_ui_policy_action>
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>notes</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:26</sys_created_on>
+        <sys_id>a33d13d0d3ed424ea4090220b54c3215</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_update_name>sys_ui_policy_action_a33d13d0d3ed424ea4090220b54c3215</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:26</sys_updated_on>
+        <table>x_1959082_smart_0_appointment</table>
+        <ui_policy display_value="Notes Mandatory for Surgery Appointments">1662cd977de045609801dd4f3000906d</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=a33d13d0d3ed424ea4090220b54c3215"/>
 </record_update>

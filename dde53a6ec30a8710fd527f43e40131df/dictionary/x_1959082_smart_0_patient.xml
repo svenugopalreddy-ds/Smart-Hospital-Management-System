@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f68c113ed5a3420aaaabe5277637c525" label="Patient" name="x_1959082_smart_0_patient" type="collection">
+        <element label="Date of Birth" mandatory="true" max_length="40" name="date_of_birth" type="glide_date"/>
+        <element label="Emergency Contact Phone" max_length="20" name="emergency_contact_phone" type="string"/>
+        <element label="Emergency Contact Name" max_length="100" name="emergency_contact_name" type="string"/>
+        <element label="Phone" mandatory="true" max_length="20" name="phone" type="string"/>
+        <element label="Last Name" mandatory="true" max_length="80" name="last_name" type="string"/>
+        <element label="Email" max_length="100" name="email" type="email"/>
+        <element label="First Name" mandatory="true" max_length="80" name="first_name" type="string"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Patient ID" max_length="40" name="patient_id" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element choice="3" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Admitted" sequence="1" value="admitted"/>
+                <element inactive_on_update="false" label="Deceased" sequence="3" value="deceased"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Discharged" sequence="2" value="discharged"/>
+            </choice>
+        </element>
+        <element choice="3" label="Gender" mandatory="true" max_length="40" name="gender" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="2" value="other"/>
+                <element inactive_on_update="false" label="Male" sequence="0" value="male"/>
+                <element inactive_on_update="false" label="Female" sequence="1" value="female"/>
+            </choice>
+        </element>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element choice="1" label="Blood Group" max_length="40" name="blood_group" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="O+" sequence="6" value="o_positive"/>
+                <element inactive_on_update="false" label="O-" sequence="7" value="o_negative"/>
+                <element inactive_on_update="false" label="AB-" sequence="5" value="ab_negative"/>
+                <element inactive_on_update="false" label="A+" sequence="0" value="a_positive"/>
+                <element inactive_on_update="false" label="A-" sequence="1" value="a_negative"/>
+                <element inactive_on_update="false" label="B+" sequence="2" value="b_positive"/>
+                <element inactive_on_update="false" label="AB+" sequence="4" value="ab_positive"/>
+                <element inactive_on_update="false" label="B-" sequence="3" value="b_negative"/>
+            </choice>
+        </element>
+        <element label="Insurance Policy Number" max_length="80" name="insurance_policy_number" type="string"/>
+        <element label="Address" max_length="500" name="address" type="string"/>
+        <element label="Insurance Provider" max_length="100" name="insurance_provider" type="string"/>
+        <index name="index">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

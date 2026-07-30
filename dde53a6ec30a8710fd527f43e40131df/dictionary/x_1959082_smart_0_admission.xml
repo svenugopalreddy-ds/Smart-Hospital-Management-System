@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="aa3453919f594efeb306610d2cc411eb" label="Admission" name="x_1959082_smart_0_admission" type="collection">
+        <element label="Admission Date" mandatory="true" max_length="40" name="admission_date" type="glide_date_time"/>
+        <element label="Reason" mandatory="true" max_length="500" name="reason" type="string"/>
+        <element choice="3" default="pending_approval" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Admitted" sequence="2" value="admitted"/>
+                <element inactive_on_update="false" label="Discharged" sequence="3" value="discharged"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="0" value="pending_approval"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="1000" name="notes" type="string"/>
+        <element label="Bed" max_length="32" name="bed" reference="x_1959082_smart_0_bed" type="reference"/>
+        <element label="Diagnosis" max_length="1000" name="diagnosis" type="string"/>
+        <element choice="3" default="pending" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Doctor" mandatory="true" max_length="32" name="doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element label="Expected Discharge Date" max_length="40" name="expected_discharge_date" type="glide_date"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <index name="index">
+            <element name="bed"/>
+        </index>
+        <index name="index2">
+            <element name="doctor"/>
+        </index>
+        <index name="index3">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

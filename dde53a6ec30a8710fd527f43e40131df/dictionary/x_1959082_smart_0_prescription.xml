@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f767486832cb43108aa5e8de3bf201ba" label="Prescription" name="x_1959082_smart_0_prescription" type="collection">
+        <element label="Doctor" mandatory="true" max_length="32" name="doctor" reference="x_1959082_smart_0_doctor" type="reference"/>
+        <element label="Appointment" max_length="32" name="appointment" reference="x_1959082_smart_0_appointment" type="reference"/>
+        <element label="Dosage" mandatory="true" max_length="80" name="dosage" type="string"/>
+        <element label="Frequency" mandatory="true" max_length="80" name="frequency" type="string"/>
+        <element choice="3" default="prescribed" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Prescribed" sequence="0" value="prescribed"/>
+                <element inactive_on_update="false" label="Dispensed" sequence="1" value="dispensed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="2" value="cancelled"/>
+            </choice>
+        </element>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element label="Duration" mandatory="true" max_length="40" name="duration" type="string"/>
+        <element label="Instructions" max_length="500" name="instructions" type="string"/>
+        <element label="Medicine" mandatory="true" max_length="32" name="medicine" reference="x_1959082_smart_0_pharmacy_medicine" type="reference"/>
+        <index name="index">
+            <element name="appointment"/>
+        </index>
+        <index name="index2">
+            <element name="doctor"/>
+        </index>
+        <index name="index3">
+            <element name="medicine"/>
+        </index>
+        <index name="index4">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e9a629ae26db45a6bc46c2175d3d48dd" label="Insurance Claim" name="x_1959082_smart_0_insurance_claim" type="collection">
+        <element label="Remarks" max_length="500" name="remarks" type="string"/>
+        <element label="Insurance Provider" mandatory="true" max_length="100" name="insurance_provider" type="string"/>
+        <element choice="3" default="submitted" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Review" sequence="1" value="under_review"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="submitted"/>
+                <element inactive_on_update="false" label="Partially Approved" sequence="3" value="partially_approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element label="Claim Amount" mandatory="true" max_length="20" name="claim_amount" type="decimal"/>
+        <element label="Approval Date" max_length="40" name="approval_date" type="glide_date_time"/>
+        <element label="Rejection Reason" max_length="500" name="rejection_reason" type="string"/>
+        <element label="Submission Date" mandatory="true" max_length="40" name="submission_date" type="glide_date_time"/>
+        <element label="Approved Amount" max_length="20" name="approved_amount" type="decimal"/>
+        <element label="Policy Number" mandatory="true" max_length="80" name="policy_number" type="string"/>
+        <index name="index">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

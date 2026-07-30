@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5987a88270f1489c8a45712e1a0354f4" label="Billing" name="x_1959082_smart_0_billing" type="collection">
+        <element label="Total Amount" mandatory="true" max_length="20" name="total_amount" type="decimal"/>
+        <element choice="3" default="pending" label="Payment Status" max_length="40" name="payment_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Overdue" sequence="3" value="overdue"/>
+                <element inactive_on_update="false" label="Paid" sequence="2" value="paid"/>
+                <element inactive_on_update="false" label="Partial" sequence="1" value="partial"/>
+                <element inactive_on_update="false" label="Waived" sequence="4" value="waived"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+            </choice>
+        </element>
+        <element label="Bill Date" mandatory="true" max_length="40" name="bill_date" type="glide_date_time"/>
+        <element label="Admission" max_length="32" name="admission" reference="x_1959082_smart_0_admission" type="reference"/>
+        <element label="Notes" max_length="500" name="notes" type="string"/>
+        <element label="Discount" max_length="20" name="discount" type="decimal"/>
+        <element label="Tax Amount" max_length="20" name="tax_amount" type="decimal"/>
+        <element label="Patient" mandatory="true" max_length="32" name="patient" reference="x_1959082_smart_0_patient" type="reference"/>
+        <element label="Insurance Claim" max_length="32" name="insurance_claim" reference="x_1959082_smart_0_insurance_claim" type="reference"/>
+        <element label="Net Amount" mandatory="true" max_length="20" name="net_amount" type="decimal"/>
+        <index name="index">
+            <element name="admission"/>
+        </index>
+        <index name="index2">
+            <element name="insurance_claim"/>
+        </index>
+        <index name="index3">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

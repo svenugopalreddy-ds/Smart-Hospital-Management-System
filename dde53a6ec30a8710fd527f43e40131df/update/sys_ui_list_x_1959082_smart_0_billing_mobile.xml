@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1959082_smart_0_billing" version="2" view="Mobile">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>admission</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>1ae6bb3bc34a0310fd527f43e40131ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>bill_date</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>9ae6bb3bc34a0310fd527f43e40131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>discount</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>12e6bb3bc34a0310fd527f43e40131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>insurance_claim</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>96e6bb3bc34a0310fd527f43e40131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>net_amount</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>1ee6bb3bc34a0310fd527f43e40131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>notes</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>92e6bb3bc34a0310fd527f43e40131b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>patient</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>1ae6bb3bc34a0310fd527f43e40131b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>payment_status</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>9ee6bb3bc34a0310fd527f43e40131b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>tax_amount</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>16e6bb3bc34a0310fd527f43e40131b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>total_amount</element>
+            <list_id display_value="x_1959082_smart_0_billing" element="NULL" name="x_1959082_smart_0_billing" parent="NULL" relationship="NULL" sys_domain="global" view="c04be242183232108bb255f46a373a63">92e6bb3bc34a0310fd527f43e40131aa</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_id>9ae6bb3bc34a0310fd527f43e40131b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1959082_smart_0_billing</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-20 08:53:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>92e6bb3bc34a0310fd527f43e40131aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1959082_smart_0_billing</sys_name>
+            <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+            <sys_update_name>sys_ui_list_x_1959082_smart_0_billing_Mobile</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-20 08:53:51</sys_updated_on>
+            <sys_user/>
+            <view display_value="Mobile" name="Mobile">c04be242183232108bb255f46a373a63</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
-  <sys_security_acl_role action="INSERT_OR_UPDATE">
-    <sys_id>e9cb4b3fcdfa4be6b1acbcf9b2301b6e</sys_id>
-    <sys_scope display_value="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_scope>
-    <sys_update_name>sys_security_acl_role_e9cb4b3fcdfa4be6b1acbcf9b2301b6e</sys_update_name>
-    <sys_security_acl>fae3ed4dd14643bd89d1c85f88c7b6cc</sys_security_acl>
-    <sys_user_role name="x_1959082_smart_0.billing_executive">dae7e2a15ad24e2fb0f4c90e523716ec</sys_user_role>
-  </sys_security_acl_role>
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-16 07:59:25</sys_created_on>
+        <sys_id>e9cb4b3fcdfa4be6b1acbcf9b2301b6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1959082_smart_0_billing.</sys_name>
+        <sys_package display_value="Smart Hospital Management System" source="x_1959082_smart_0">dde53a6ec30a8710fd527f43e40131df</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Management System">dde53a6ec30a8710fd527f43e40131df</sys_scope>
+        <sys_security_acl display_value="x_1959082_smart_0_billing">fae3ed4dd14643bd89d1c85f88c7b6cc</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_e9cb4b3fcdfa4be6b1acbcf9b2301b6e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-16 07:59:25</sys_updated_on>
+        <sys_user_role display_value="x_1959082_smart_0.billing_executive" name="x_1959082_smart_0.billing_executive">dae7e2a15ad24e2fb0f4c90e523716ec</sys_user_role>
+    </sys_security_acl_role>
 </record_update>
